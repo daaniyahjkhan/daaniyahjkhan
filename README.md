@@ -30,16 +30,6 @@
 
 ---
 
-## 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=daaniyahjkhan&theme=tokyonight" />
-
-</div>
-
----
-
 ## 🌱 Currently Working On
 
 - 🥇 Building MapMyCareer
